@@ -1,0 +1,6 @@
+[user]
+	name = Samir Berg
+	email = samir50-coder@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
